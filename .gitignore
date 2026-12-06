@@ -1,0 +1,8 @@
+node_modules/
+.env
+database/sqlite/*.db
+database/sqlite/*.db-shm
+database/sqlite/*.db-wal
+npm-debug.log*
+.DS_Store
+.postman/
