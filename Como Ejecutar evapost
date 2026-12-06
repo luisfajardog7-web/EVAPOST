@@ -1,0 +1,47 @@
+Paso  1: Entramos a  estas carpetas en disco local c 
+C:\xampp\htdocs
+creamos 1 nueva carpeta llamama sustentacion_parcial
+C:\xampp\htdocs\sustentacion_parcial esata seria la ruta que quedaria.
+En esta carpeta abrimos una terminal en powershell y clonamos el repositorio de la siguiente manera
+git clone https://github.com/luisfajardog7-web/EVAPOST.git le damos enter y esto descarga el repositorio
+con este paso el repositorio ya quedaria clonado en  la carpeta sustentacion_parcial.
+
+Paso 2: Entramos a visual estudio code y abrimos la carpeta que creamos llamada  sustentacion_parcial dentro de esta carpeta estaria guardado nuestro proyecto llamado evapost
+ya aqui estaria nuestro proyecto api asi quedaria la ruta de las carpetas C:\xampp\htdocs\sustentacion_parcial\EVAPOST.
+nos ubicamos encima de cualquier carpeta y ejecutamos el comando (control +  Ñ) esto abrira una terminal en el proyecto  lo que  aremos en esta terminal es descargar las  dependencias que faltan.
+Nos abrira la siguiente ruta C:\xampp\htdocs\sustentacion_parcial\EVAPOST> si no les abre esta ruta completa tendran que darle (cd evapost) para que queden el la ruta correcta.
+Dentro de la ruta ejecutamos el siguiente comando (npm install) este comando es el que descarga las dependencias.
+nos  tendria que quedar algo similar a esto. 
+
+added 94 packages, and audited 95 packages in 5s
+
+38 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+Paso 3: Dercargar o importar base de datos  eso estara ubicado en la siguiente ruta
+C:\xampp\htdocs\sustentacion_parcial\EVAPOST\database\mysql/schema.sql
+necesitamos que descargue la base de datos  para que la api funcione la base de datos quedara con el siguiente nombre evapost_auth.
+
+Paso 4: (Copy-Item .env.example .env)  con este comando ejecutamos una copia del archivo .env donde vamos a comfigurar la bases de datos poner contraseña y usuario si su mysql tiene contraseña y demas.
+comfiguramos esto con nuestro usuario y demas.
+DB_USER=root
+DB_PASSWORD=mi_clave_super_secreta
+DB_NAME=evapost_auth
+
+Paso 5: Dentro de la terminal del proyecto ejecutamos (nmp run dev) esto es para validar que las api quedo funcionando corectamente, adicional a esto tambien tenemos que validar que XAMMP  este corriendo correctamente. 
+
+paso 6: Ahora vamos a entrar a postman y vamos a inportar las (Postman Collection) esto es para ejecutar todas las funciobalidades de la  api  en la parte superior izquierda entramos a (file) luego (import) luego (file) aqui nos tocara uno por uno importar estos 2 archivos.
+EVAPOST.postman_collection.json
+EVAPOST.postman_environment.json
+
+Si no los encuentran estas serian las rutas correctas para encontrarlos.
+
+c:\xampp\htdocs\sustentacion_parcial\EVAPOST\postman\EVAPOST.postman_collection.json
+c:\xampp\htdocs\sustentacion_parcial\EVAPOST\postman\EVAPOST.postman_environment.json
+
+Paso 7: Al importar estos archivos abrimos postamn y ya podriamos  hacer las pruebas corespondientes a la evaluacion.
+
+Paso 8: Para empezar  con las pruebas de postman primero entramos a  (login) luego le damos (send) para generar el token ya que si no generamos primero el token al no estar activo por desirlo asi no nos dejaria hacer las pruebas como listar, crear y demas.
+
